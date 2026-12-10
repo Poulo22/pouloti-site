@@ -3,97 +3,146 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Confidentialité et protection des renseignements personnels (Loi 25) — Poulo TI</title>
-<meta name="description" content="Politique de confidentialité de Poulo TI conforme à la Loi 25 : responsable désigné, absence de témoins, journaux techniques OVHcloud, transit Formspree et droits d’accès.">
+<title>Politique de confidentialité — Poulo TI</title>
+<meta name="description" content="Politique de confidentialité de Poulo TI — dépannage informatique à domicile (Lévis, Québec et Thetford Mines) et à distance partout au Québec.">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#2C4157">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'">
+<meta name="theme-color" content="#0E1822">
 <link rel="canonical" href="https://pouloti.com/confidentialite.html">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/fonts/spectral-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/fira-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=6">
+<link rel="preload" href="/fonts/source-sans-3-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/source-sans-3-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=3">
 </head>
 <body>
-<a class="saut" href="#contenu">Aller au contenu</a>
+<a class="saut" href="#contenu">Aller au contenu principal</a>
 
-<header class="haut" id="entete">
-  <div class="conteneur">
+<div class="barre-utilitaire" role="region" aria-label="Coordonnées rapides">
+  <div class="conteneur barre-utilitaire-grille">
+    <span class="barre-villes">Lévis · Québec · Thetford Mines</span>
+    <div class="barre-actions">
+      <a class="barre-lien-contact" href="/#contact">Contact</a>
+      <a class="bouton-telephone-haut" href="tel:+14188142001" aria-label="Appeler Poulo TI au 418 814-2001">
+        <svg class="icone-tel" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M3.5 4.5c0 7.2 4.8 12 12 12l2-2.2-3.2-1.8-1.5 1.5c-2.6-1.2-4.8-3.4-6-6l1.5-1.5L6.5 3.3 3.5 4.5Z"/>
+        </svg>
+        <span class="libelle-appeler-mobile">Appeler · </span><span class="numero-tel">418 814-2001</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<header class="entete-principale" id="entete">
+  <div class="conteneur entete-grille">
     <a class="marque" href="/">
       <svg class="marque-sceau" viewBox="0 0 100 100" aria-hidden="true">
-        <rect x="2" y="2" width="96" height="96" rx="18" fill="var(--ardoise-nuit)"/>
-        <path fill="var(--papier)" fill-rule="evenodd" d="M18 24 H37.5 A15.5 15.5 0 0 1 37.5 55 H29 V76 H18 Z M29 34.5 V44.5 H37.5 A5 5 0 0 0 37.5 34.5 Z"/>
-        <path fill="var(--papier)" d="M56 24 H82 V34.5 H74.5 V76 H63.5 V34.5 H56 Z"/>
-        <circle cx="46.25" cy="69.5" r="6.5" fill="#C68B59"/>
+        <rect width="100" height="100" rx="10" fill="#172636"/>
+        <path fill="#FAFAF7" fill-rule="evenodd" d="M19 23H38C47.2 23 52.5 28.6 52.5 37.5C52.5 46.4 47.2 52 38 52H28.5V77H19V23ZM28.5 31.5V43.5H37.2C41.4 43.5 43.5 41.3 43.5 37.5C43.5 33.7 41.4 31.5 37.2 31.5H28.5Z"/>
+        <path fill="#FAFAF7" d="M54 23H83V31.5H73V77H63.5V31.5H54V23Z"/>
+        <circle cx="80" cy="71" r="6.5" fill="#C97435"/>
       </svg>
-      <span class="marque-texte">
-        <span class="marque-nom">Poulo TI</span>
-        <span class="marque-sous">Sécurité Microsoft 365</span>
-      </span>
+      <span class="marque-nom">Poulo TI</span>
     </a>
-
-    <button class="menu-bouton" id="menu-bouton" type="button" aria-expanded="false" aria-controls="nav-zone">
-      <span>Menu</span>
-      <span class="menu-icone" aria-hidden="true"><span></span><span></span><span></span></span>
-    </button>
 
     <div class="nav-zone" id="nav-zone">
       <nav aria-label="Navigation principale">
         <ul>
-          <li><a href="/#offres">Prix</a></li>
-          <li><a href="/#services-ti">Services</a></li>
-          <li><a href="/#deroulement">Déroulement</a></li>
-          <li><a href="/#a-propos">À propos</a></li>
-          <li><a href="/#contact">Contact</a></li>
+          <li><a class="lien-nav" href="/#services">Services</a></li>
+          <li><a class="lien-nav" href="/#tarifs">Tarifs</a></li>
+          <li><a class="lien-nav" href="/#a-propos">À propos</a></li>
+          <li><a class="lien-nav" href="/#faq">FAQ</a></li>
         </ul>
       </nav>
-      <a class="bouton bouton-primaire bouton-compact nav-cta" href="/#contact">Audit Flash</a>
+      <a class="bouton-cuivre nav-rdv-mobile" href="/#contact">Prendre rendez-vous</a>
+    </div>
+
+    <div class="entete-droite">
+      <a class="bouton-cuivre nav-rdv-bureau" href="/#contact">Prendre rendez-vous</a>
+      <button class="menu-bouton" id="menu-bouton" type="button" aria-expanded="false" aria-controls="nav-zone">Menu</button>
     </div>
   </div>
 </header>
 
 <main id="contenu">
-  <section class="page-interne surface-papier" aria-labelledby="titre-page-confidentialite">
+  <section class="page-texte" aria-labelledby="titre-page-confidentialite">
     <div class="conteneur">
-      <p class="surtitre">Loi sur la protection des renseignements personnels dans le secteur privé (Loi 25)</p>
-      <h1 id="titre-page-confidentialite" class="titre-page">Politique de confidentialité et protection des renseignements personnels</h1>
-      <p class="intro">Entrée en vigueur et dernière mise à jour : 26 novembre 2026.</p>
-      <ul class="confidentialite-liste">
-        <li><strong>Responsable de la protection des renseignements personnels :</strong> Daouda Sow, fondateur de Poulo TI, Lévis (Québec) — <a href="mailto:daouda.sow@pouloti.com">daouda.sow@pouloti.com</a> · <a href="tel:+14188142001">418 814-2001</a>.</li>
-        <li><strong>Absence de témoins (cookies) et de traceurs :</strong> ce site ne dépose aucun témoin, n’utilise aucun outil de mesure d’audience ni aucun traceur publicitaire, et héberge localement l’ensemble de ses polices et ressources graphiques.</li>
-        <li><strong>Hébergement web et journaux techniques :</strong> le site <code>pouloti.com</code> est hébergé par <strong>OVHcloud</strong>. Comme tout serveur web standard, l’infrastructure d’hébergement consigne automatiquement des journaux techniques d’accès HTTP (adresse IP de connexion, horodatage, URL demandée, code de réponse et navigateur) aux seules fins de sécurité informatique, de prévention des abus et de diagnostic technique, sans aucun profilage des visiteurs.</li>
-        <li><strong>Formulaire de contact et communication hors Québec :</strong> l’acheminement technique du formulaire est traité par <strong>Formspree, Inc.</strong> (dont les serveurs sont situés aux <strong>États-Unis</strong>) afin de transmettre votre message vers ma boîte courriel. Conformément à la Loi 25, l’utilisation de ce formulaire implique que les renseignements saisis (nom, organisation, courriel professionnel, tranche d’effectif et besoin) sont communiqués hors du Québec pour cette seule fin. Si vous préférez éviter ce transit, écrivez directement à <a href="mailto:daouda.sow@pouloti.com">daouda.sow@pouloti.com</a>.</li>
-        <li><strong>Utilisation et durée de conservation :</strong> les renseignements transmis via le formulaire servent uniquement à répondre à votre demande ; ils ne sont ni vendus, ni loués, ni utilisés pour de la prospection sans votre accord, et sont supprimés au plus tard après 12 mois en l’absence de mandat. Lors d’un mandat d’Audit Flash, les extractions techniques sont stockées sur un volume local chiffré par BitLocker, remises par lien chiffré temporaire et intégralement purgées 30 jours après la livraison finale.</li>
-        <li><strong>Droits d’accès, de rectification et de retrait :</strong> vous pouvez demander l’accès à vos renseignements personnels, leur rectification ou leur suppression en tout temps en écrivant à <a href="mailto:daouda.sow@pouloti.com">daouda.sow@pouloti.com</a> (réponse sous 30 jours maximum).</li>
+      <h1 id="titre-page-confidentialite">Politique de confidentialité</h1>
+      <p>Mise à jour : 10 décembre 2026</p>
+
+      <h2>1. Responsable de la protection des renseignements personnels</h2>
+      <p>Le responsable des renseignements personnels chez Poulo TI est :</p>
+      <p><strong>Daouda Sow</strong> — Poulo TI, Lévis (Québec)<br>
+      Courriel : <a href="mailto:daouda.sow@pouloti.com">daouda.sow@pouloti.com</a> · Téléphone : <a href="tel:+14188142001">(418) 814-2001</a></p>
+
+      <h2>2. Respect de votre vie privée pendant un dépannage</h2>
+      <ul>
+        <li><strong>Accès avec votre accord seulement :</strong> que ce soit à domicile (Lévis, Québec, Thetford Mines) ou en soutien à distance partout au Québec (via AnyDesk), j’accède à votre ordinateur uniquement avec votre permission. À distance, vous voyez tout ce que je fais à l’écran et vous pouvez couper la connexion à tout moment.</li>
+        <li><strong>Aucune copie de vos fichiers personnels :</strong> je ne copie pas vos photos, documents ou dossiers personnels sur mes appareils. Lors d’un transfert vers un nouvel ordinateur ou une sauvegarde, vos fichiers passent directement d’un support vous appartenant à un autre.</li>
+        <li><strong>Aucun mot de passe conservé :</strong> je ne garde aucun mot de passe après une intervention. Si un mot de passe temporaire est utilisé pendant une configuration, nous le changeons ensemble avant la fin de la séance.</li>
       </ul>
-      <p class="retour-accueil"><a class="bouton bouton-secondaire" href="/">Retour à l’accueil</a></p>
+
+      <h2>3. Navigation sur ce site web</h2>
+      <p>Ce site ne dépose aucun témoin publicitaire (cookie) et n’utilise aucun outil de pistage. Toutes les polices et images sont hébergées directement sur <code>pouloti.com</code> (hébergeur OVHcloud, qui consigne uniquement les journaux techniques d’accès habituels comme l’adresse IP pour la sécurité du serveur).</p>
+
+      <h2>4. Formulaire de contact</h2>
+      <ul>
+        <li><strong>Informations demandées :</strong> lorsque vous m’écrivez avec le formulaire, je reçois seulement votre nom, votre téléphone ou courriel, votre ville et la description de votre problème.</li>
+        <li><strong>Utilisation :</strong> ces renseignements servent uniquement à vous répondre et à planifier un rendez-vous. Ils ne sont jamais vendus ni partagés à des fins publicitaires.</li>
+        <li><strong>Acheminement du message :</strong> l’envoi du formulaire passe par le service <strong>Formspree, Inc.</strong> (serveurs situés aux États-Unis) pour acheminer votre message vers ma boîte courriel. Si vous préférez éviter cet intermédiaire, écrivez directement à <a href="mailto:daouda.sow@pouloti.com">daouda.sow@pouloti.com</a> ou appelez au <a href="tel:+14188142001">(418) 814-2001</a>.</li>
+        <li><strong>Conservation :</strong> les messages sans suite sont supprimés au plus tard après 12 mois.</li>
+      </ul>
+
+      <h2>5. Vos droits</h2>
+      <p>Conformément aux lois du Québec sur la protection des renseignements personnels, vous pouvez en tout temps demander de consulter, corriger ou faire supprimer les renseignements vous concernant en écrivant à <a href="mailto:daouda.sow@pouloti.com">daouda.sow@pouloti.com</a>.</p>
+      <p><br><a class="bouton-cuivre" href="/">Retour à l’accueil</a></p>
     </div>
   </section>
 </main>
 
-<footer>
+<footer class="pied-nuit">
   <div class="conteneur">
-    <div>
-      <div class="pied-marque">
-        <svg class="marque-sceau" viewBox="0 0 100 100" aria-hidden="true">
-          <rect x="2" y="2" width="96" height="96" rx="18" fill="var(--marine)"/>
-          <path fill="var(--papier)" fill-rule="evenodd" d="M18 24 H37.5 A15.5 15.5 0 0 1 37.5 55 H29 V76 H18 Z M29 34.5 V44.5 H37.5 A5 5 0 0 0 37.5 34.5 Z"/>
-          <path fill="var(--papier)" d="M56 24 H82 V34.5 H74.5 V76 H63.5 V34.5 H56 Z"/>
-          <circle cx="46.25" cy="69.5" r="6.5" fill="#C68B59"/>
-        </svg>
-        <span>Poulo TI</span>
+    <div class="pied-colonnes">
+      <div class="pied-col">
+        <h3 class="pied-titre">Services</h3>
+        <ul class="pied-liste">
+          <li><a href="/#services">Ordinateur lent ou infecté</a></li>
+          <li><a href="/#services">Nouvel ordinateur et fin de Windows 10</a></li>
+          <li><a href="/#services">Wi-Fi, réseau et imprimante</a></li>
+          <li><a href="/#services">Courriel, sauvegardes et sécurité</a></li>
+          <li><a href="/#services">Soutien à distance</a></li>
+        </ul>
       </div>
-      <p>© 2026 Poulo TI — Daouda Sow</p>
-      <p>Lévis (Québec) — à distance partout au Québec et sur place à Québec et Chaudière-Appalaches</p>
+
+      <div class="pied-col">
+        <h3 class="pied-titre">Poulo TI</h3>
+        <ul class="pied-liste">
+          <li><a href="/#services">Services</a></li>
+          <li><a href="/#tarifs">Tarifs</a></li>
+          <li><a href="/#a-propos">À propos</a></li>
+          <li><a href="/#faq">Questions fréquentes</a></li>
+          <li><a href="/confidentialite.html" aria-current="page">Politique de confidentialité</a></li>
+        </ul>
+      </div>
+
+      <div class="pied-col">
+        <h3 class="pied-titre">Contact</h3>
+        <ul class="pied-liste pied-coordonnees">
+          <li><a class="mono" href="tel:+14188142001">418 814-2001</a></li>
+          <li><a class="mono" href="mailto:daouda.sow@pouloti.com">daouda.sow@pouloti.com</a></li>
+          <li>À domicile : Lévis, Québec, Thetford Mines</li>
+          <li>À distance : partout au Québec</li>
+        </ul>
+      </div>
     </div>
-    <div class="pied-droit">
-      <p>Poulo TI — Sécurité Microsoft 365</p>
-      <p><a href="/confidentialite.html">Confidentialité (Loi 25)</a> · <a href="https://www.linkedin.com/in/daouda-sow-ab02a1171" rel="noopener noreferrer">LinkedIn</a> · Pas un avis juridique</p>
+
+    <div class="pied-bas">
+      <span>© 2026 Poulo TI · Lévis (Québec)</span>
+      <a href="/confidentialite.html" aria-current="page">Politique de confidentialité</a>
     </div>
   </div>
 </footer>
-<script src="/app.js?v=2" defer></script>
+
+<script src="/app.js?v=3" defer></script>
 </body>
 </html>

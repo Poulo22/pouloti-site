@@ -6,67 +6,67 @@
 <title>Page introuvable (404) — Poulo TI</title>
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#2C4157">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'self'; object-src 'none'">
+<meta name="theme-color" content="#0E1822">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/fonts/spectral-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/fira-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=6">
+<link rel="preload" href="/fonts/source-sans-3-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/source-sans-3-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=3">
 </head>
 <body>
-<a class="saut" href="#contenu">Aller au contenu</a>
+<a class="saut" href="#contenu">Aller au contenu principal</a>
 
-<header class="haut" id="entete">
-  <div class="conteneur">
+<div class="barre-utilitaire" role="region" aria-label="Coordonnées rapides">
+  <div class="conteneur barre-utilitaire-grille">
+    <span class="barre-villes">Lévis · Québec · Thetford Mines</span>
+    <div class="barre-actions">
+      <a class="barre-lien-contact" href="/#contact">Contact</a>
+      <a class="bouton-telephone-haut" href="tel:+14188142001" aria-label="Appeler Poulo TI au 418 814-2001">
+        <svg class="icone-tel" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M3.5 4.5c0 7.2 4.8 12 12 12l2-2.2-3.2-1.8-1.5 1.5c-2.6-1.2-4.8-3.4-6-6l1.5-1.5L6.5 3.3 3.5 4.5Z"/>
+        </svg>
+        <span class="libelle-appeler-mobile">Appeler · </span><span class="numero-tel">418 814-2001</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<header class="entete-principale" id="entete">
+  <div class="conteneur entete-grille">
     <a class="marque" href="/">
       <svg class="marque-sceau" viewBox="0 0 100 100" aria-hidden="true">
-        <rect x="2" y="2" width="96" height="96" rx="18" fill="var(--ardoise-nuit)"/>
-        <path fill="var(--papier)" fill-rule="evenodd" d="M18 24 H37.5 A15.5 15.5 0 0 1 37.5 55 H29 V76 H18 Z M29 34.5 V44.5 H37.5 A5 5 0 0 0 37.5 34.5 Z"/>
-        <path fill="var(--papier)" d="M56 24 H82 V34.5 H74.5 V76 H63.5 V34.5 H56 Z"/>
-        <circle cx="46.25" cy="69.5" r="6.5" fill="#C68B59"/>
+        <rect width="100" height="100" rx="10" fill="#172636"/>
+        <path fill="#FAFAF7" fill-rule="evenodd" d="M19 23H38C47.2 23 52.5 28.6 52.5 37.5C52.5 46.4 47.2 52 38 52H28.5V77H19V23ZM28.5 31.5V43.5H37.2C41.4 43.5 43.5 41.3 43.5 37.5C43.5 33.7 41.4 31.5 37.2 31.5H28.5Z"/>
+        <path fill="#FAFAF7" d="M54 23H83V31.5H73V77H63.5V31.5H54V23Z"/>
+        <circle cx="80" cy="71" r="6.5" fill="#C97435"/>
       </svg>
-      <span class="marque-texte">
-        <span class="marque-nom">Poulo TI</span>
-        <span class="marque-sous">Sécurité Microsoft 365</span>
-      </span>
+      <span class="marque-nom">Poulo TI</span>
     </a>
+
+    <div class="entete-droite">
+      <a class="bouton-cuivre nav-rdv-bureau" href="/#contact">Prendre rendez-vous</a>
+    </div>
   </div>
 </header>
 
 <main id="contenu">
-  <section class="page-interne surface-papier" aria-labelledby="titre-404">
+  <section class="page-texte" aria-labelledby="titre-404">
     <div class="conteneur">
-      <p class="surtitre">Erreur 404</p>
-      <h1 id="titre-404" class="titre-page">Cette page n’existe pas ou a été déplacée.</h1>
-      <p class="intro">Vous pouvez retourner à la page d’accueil pour consulter l’offre d’Audit Flash Microsoft 365 et les services de gestion des postes Windows avec Intune.</p>
-      <p class="retour-accueil"><a class="bouton bouton-primaire" href="/">Retour à l’accueil</a></p>
+      <h1 id="titre-404">Cette page est introuvable.</h1>
+      <p>La page demandée n’existe plus ou a changé d’adresse. Retournez à l’accueil pour voir les services et les tarifs de dépannage informatique.</p>
+      <p><br><a class="bouton-cuivre" href="/">Retour à l’accueil</a></p>
     </div>
   </section>
 </main>
 
-<footer>
+<footer class="pied-nuit">
   <div class="conteneur">
-    <div>
-      <div class="pied-marque">
-        <svg class="marque-sceau" viewBox="0 0 100 100" aria-hidden="true">
-          <rect x="2" y="2" width="96" height="96" rx="18" fill="var(--marine)"/>
-          <path fill="var(--papier)" fill-rule="evenodd" d="M18 24 H37.5 A15.5 15.5 0 0 1 37.5 55 H29 V76 H18 Z M29 34.5 V44.5 H37.5 A5 5 0 0 0 37.5 34.5 Z"/>
-          <path fill="var(--papier)" d="M56 24 H82 V34.5 H74.5 V76 H63.5 V34.5 H56 Z"/>
-          <circle cx="46.25" cy="69.5" r="6.5" fill="#C68B59"/>
-        </svg>
-        <span>Poulo TI</span>
-      </div>
-      <p>© 2026 Poulo TI — Daouda Sow</p>
-      <p>Lévis (Québec) — à distance partout au Québec et sur place à Québec et Chaudière-Appalaches</p>
-    </div>
-    <div class="pied-droit">
-      <p>Poulo TI — Sécurité Microsoft 365</p>
-      <p><a href="/confidentialite.html">Confidentialité (Loi 25)</a> · <a href="https://www.linkedin.com/in/daouda-sow-ab02a1171" rel="noopener noreferrer">LinkedIn</a> · Pas un avis juridique</p>
+    <div class="pied-bas">
+      <span>© 2026 Poulo TI · Lévis (Québec) · <a class="mono" href="tel:+14188142001">418 814-2001</a></span>
+      <a href="/confidentialite.html">Politique de confidentialité</a>
     </div>
   </div>
 </footer>
-<script src="/app.js?v=2" defer></script>
 </body>
 </html>
