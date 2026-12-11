@@ -1,0 +1,33 @@
+/* Poulo TI — page « Tous mes liens » */
+@font-face{font-family:'Source Sans 3';src:url('/fonts/source-sans-3-latin-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Source Sans 3';src:url('/fonts/source-sans-3-latin-600.woff2') format('woff2');font-weight:600;font-display:swap}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:#0A121A}
+body{margin:0;min-height:100vh;font-family:'Source Sans 3',system-ui,sans-serif;color:#fff;
+  background:radial-gradient(ellipse at 50% 0%,#1E3246 0%,#0F1A25 55%,#0A121A 100%) no-repeat;}
+.carte{max-width:460px;margin:0 auto;padding:40px 20px 32px;text-align:center}
+.photo{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:50% 15%;
+  background:#172636;border:3px solid #C97435}
+h1{font-size:2rem;font-weight:600;letter-spacing:-.02em;margin:14px 0 2px}
+.sous-titre{margin:0;font-size:1.1rem;color:#D6DFE8}
+.zones{margin:14px 0 4px;color:#E08D4D;font-weight:600;font-size:1.05rem;line-height:1.4}
+.zones span{color:#D6DFE8;font-weight:400;font-size:.95rem}
+.heures{margin:0 0 24px;color:#AEBBC8;font-size:.95rem}
+.liens{display:flex;flex-direction:column;gap:12px}
+.lien{display:flex;align-items:center;gap:14px;padding:15px 18px;border-radius:12px;
+  background:#172636;border:1px solid #2A3F55;color:#fff;text-decoration:none;font-weight:600;font-size:1.05rem;
+  transition:background .15s,border-color .15s,transform .15s}
+.lien:hover,.lien:focus-visible{background:#1F3247;border-color:#C97435;transform:translateY(-1px)}
+.lien:focus-visible{outline:3px solid #E08D4D;outline-offset:2px}
+.lien svg{width:24px;height:24px;flex:none;fill:none;stroke:#E08D4D;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.lien span{flex:1;text-align:left}
+.lien.principal{background:#9A531C;border-color:#9A531C}
+.lien.principal svg{stroke:#fff}
+.lien.principal:hover,.lien.principal:focus-visible{background:#AD5F22;border-color:#E08D4D}
+.partager{margin-top:22px;padding:12px 22px;border-radius:999px;border:1px solid #E08D4D;background:transparent;
+  color:#E08D4D;font:600 1rem 'Source Sans 3',system-ui,sans-serif;cursor:pointer}
+.partager:hover,.partager:focus-visible{background:#E08D4D;color:#0E1822}
+.copie{min-height:1.2em;margin:10px 0 0;color:#AEBBC8;font-size:.9rem}
+.pied{margin-top:28px;font-size:.9rem;color:#8A99A8}
+.pied a{color:#AEBBC8}
+@media (prefers-reduced-motion:reduce){.lien{transition:none}.lien:hover{transform:none}}
