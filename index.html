@@ -7,7 +7,6 @@
 <meta name="description" content="Dépannage informatique à Lévis, Québec et Thetford Mines, et à distance partout au Québec. Ordinateurs, Wi-Fi, imprimantes, courriel et sécurité de base pour particuliers et petites entreprises. 418 814-2001.">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0E1822">
-<!-- À FOURNIR : balise google-site-verification -->
 <link rel="canonical" href="https://pouloti.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_CA">
@@ -26,7 +25,7 @@
 <link rel="preload" href="/fonts/source-sans-3-latin-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/ibm-plex-mono-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" type="image/avif" imagesrcset="/assets/daouda-buste-v2-1x.avif 1x, /assets/daouda-buste-v2-2x.avif 2x">
-<link rel="stylesheet" href="/styles.css?v=3">
+<link rel="stylesheet" href="/styles.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -36,7 +35,24 @@
   "image": "https://pouloti.com/og-image.png",
   "telephone": "+1-418-814-2001",
   "email": "daouda.sow@pouloti.com",
+  "logo": "https://pouloti.com/logo-poulo-ti-720.png",
   "priceRange": "$$",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "17:00",
+      "closes": "21:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday"],
+      "opens": "09:00",
+      "closes": "20:00"
+    }
+  ],
+  "hasMap": "https://maps.google.com/maps?cid=6065162521550524638",
+  "sameAs": ["https://maps.google.com/maps?cid=6065162521550524638"],
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Lévis",
@@ -172,7 +188,7 @@
 
 <main id="contenu">
 
-  <!-- Hero bleu nuit profond inspiré de Solulan -->
+  <!-- Hero -->
   <section class="hero-nuit" aria-labelledby="titre-hero">
     <div class="conteneur hero-grille">
       <div class="hero-col-texte">
@@ -430,22 +446,16 @@
           </ul>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- À COMPLÉTER : lien d'avis Google Business, puis réafficher la section
-  <section class="section-alternee" aria-labelledby="titre-avis">
-    <div class="conteneur">
       <div class="avis-bloc">
         <div>
-          <h2 id="titre-avis">Vous avez fait affaire avec moi ?</h2>
+          <h3 id="titre-avis">Vous avez fait affaire avec moi ?</h3>
           <p>Votre avis aide d’autres personnes à me trouver.</p>
         </div>
-        <a class="bouton-contour" href="URL_GOOGLE_BUSINESS">Laisser un avis Google</a>
+        <a class="bouton-contour" href="https://search.google.com/local/writereview?placeid=ChIJfc0O9mg3yaER3hAIwi3JK1Q" rel="noopener">Laisser un avis Google</a>
       </div>
     </div>
   </section>
-  -->
 
   <!-- Questions fréquentes -->
   <section id="faq" class="section-claire rev-section" aria-labelledby="titre-faq">
@@ -462,7 +472,7 @@
 
         <details class="faq-accordeon">
           <summary>Quelles sont vos heures ?</summary>
-          <p class="faq-reponse">Les soirs de semaine et la fin de semaine, sur rendez-vous.</p>
+          <p class="faq-reponse">Du lundi au vendredi de 17 h à 21 h, et le samedi et le dimanche de 9 h à 20 h, sur rendez-vous.</p>
         </details>
 
         <details class="faq-accordeon">
@@ -561,7 +571,7 @@
     </div>
   </section>
 
-  <!-- Bloc final bleu nuit inspiré de Solulan (aucun chiffre inventé) -->
+  <!-- Bloc final -->
   <section class="bandeau-final rev-section" aria-labelledby="titre-bandeau-final">
     <div class="conteneur bandeau-final-interieur">
       <h2 id="titre-bandeau-final">Votre ordinateur vous donne du fil à retordre ?</h2>

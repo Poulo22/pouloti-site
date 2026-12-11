@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Poulo TI (v3) — Design sobre inspiré des grands MSP québécois (Solulan)
+   Poulo TI (v4) — Feuille de styles
    Typographie unique : Source Sans 3 (400, 500, 600) + IBM Plex Mono (prix)
    Palette disciplinée : bleu nuit #0E1822, papier #FAFAF7, 1 seul accent cuivre #9A531C
    ========================================================================== */
@@ -137,7 +137,7 @@ h1, h2, h3, h4 {
   overflow-wrap: break-word;
 }
 
-/* H2 sobres à la Solulan : graisse 400, interlignage franc, sans surtitre artificiel */
+/* H2 sobres : graisse 400, interlignage franc, sans surtitre artificiel */
 h2 {
   font-weight: 400;
   font-size: clamp(30px, 3.2vw, 44px);
@@ -451,7 +451,7 @@ a:hover {
 }
 
 /* ==========================================================================
-   3. Hero bleu nuit uni (inspiré de Solulan)
+   3. Hero bleu nuit uni
    ========================================================================== */
 .hero-nuit {
   position: relative;
@@ -1613,5 +1613,50 @@ a:hover {
   }
   .pied-liste {
     gap: 8px;
+  }
+}
+
+/* Avis Google (dans la section À propos) */
+.avis-bloc {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 56px;
+  padding-top: 32px;
+  border-top: 1px solid var(--filet);
+}
+.avis-bloc h3 {
+  margin: 0 0 4px;
+  font-size: 22px;
+  color: var(--encre);
+}
+.avis-bloc p {
+  margin: 0;
+  font-size: 17px;
+  color: var(--texte);
+}
+.bouton-contour {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  background: transparent;
+  border: 1px solid var(--cuivre);
+  border-radius: var(--rayon);
+  color: var(--cuivre-fonce);
+  font: 600 16px/1.2 var(--police);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background var(--duree) ease, color var(--duree) ease;
+}
+.bouton-contour:hover {
+  background: var(--cuivre);
+  color: var(--clair);
+}
+@media (max-width: 860px) {
+  .avis-bloc {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
