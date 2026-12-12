@@ -1759,3 +1759,24 @@ a:hover {
 /* À propos : paragraphes successifs et lien LinkedIn */
 .apropos-corps p + p { margin-top: 14px; }
 .apropos-corps .apropos-linkedin { margin-top: 18px; font-size: 17px; font-weight: 600; }
+
+/* À propos : photos au travail */
+.apropos-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 28px;
+  max-width: 492px;
+}
+.apropos-photo { margin: 0; }
+.apropos-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 6px;
+}
+@media (max-width: 760px) {
+  .apropos-photos { margin: 20px 0 8px; }
+}
