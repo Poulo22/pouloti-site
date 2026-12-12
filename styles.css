@@ -1752,3 +1752,7 @@ a:hover {
     padding: 40px 0 56px;
   }
 }
+
+/* À propos : paragraphes successifs et lien LinkedIn */
+.apropos-corps p + p { margin-top: 14px; }
+.apropos-corps .apropos-linkedin { margin-top: 18px; font-size: 17px; font-weight: 600; }
