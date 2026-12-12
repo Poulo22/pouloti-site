@@ -38,6 +38,18 @@
       });
     }, { threshold: 0.08, rootMargin: '0px 0px -32px 0px' });
 
+    // Filet de sécurité : une section déjà dépassée (saut par ancre, défilement très rapide) s'affiche quand même.
+    var verifierSautees = function () {
+      document.querySelectorAll('.rev-section.pret-anim:not(.visible)').forEach(function (sec) {
+        if (sec.getBoundingClientRect().top < (window.innerHeight || 0)) {
+          sec.classList.add('visible');
+          observateur.unobserve(sec);
+        }
+      });
+    };
+    window.addEventListener('scroll', verifierSautees, { passive: true });
+    window.addEventListener('hashchange', verifierSautees);
+
     sections.forEach(function (sec) {
       var rect = sec.getBoundingClientRect();
       if (rect.top > hauteurVue * 0.94) {
